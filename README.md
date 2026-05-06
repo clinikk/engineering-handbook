@@ -9,13 +9,13 @@ Shared engineering rules and AI-assistant guidance for Clinikk.
 ## How to use
 
 ### In Cursor
-Settings → *Rules, Skills, Subagents* → *+ New* → *Import from GitHub*, paste:
+Settings → *Rules, Skills, Subagents* → *+ New* → *Import from GitHub*, paste the **repo URL** (not a file URL — Cursor clones the repo):
 
 ```
-https://github.com/clinikk/engineering-handbook/blob/main/CLINIKK_DEV_RULES.md
+https://github.com/clinikk/engineering-handbook
 ```
 
-Set **Apply: Always**.
+Cursor will pull `CLINIKK_DEV_RULES.md` from the repo. Set **Apply: Always**.
 
 ### In Claude Code / Codex / Windsurf / any tool that supports `AGENTS.md`
 Drop the rules into `AGENTS.md` at the root of each Clinikk service repo:
